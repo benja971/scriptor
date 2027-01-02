@@ -25,6 +25,7 @@ const FILES = [
   '/finder.js',
   '/profile.js',
   '/card.js',
+  '/library.js',
   '/dom.js',
   '/entry.js',
   '/actions.js',

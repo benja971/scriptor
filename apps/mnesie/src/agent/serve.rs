@@ -158,6 +158,11 @@ const APP_FILES: &[(&str, &str, &[u8])] = &[
         include_bytes!("../../../../packages/interface/card.js"),
     ),
     (
+        "/library.js",
+        "text/javascript; charset=utf-8",
+        include_bytes!("../../../../packages/interface/library.js"),
+    ),
+    (
         "/dom.js",
         "text/javascript; charset=utf-8",
         include_bytes!("../../../../packages/interface/dom.js"),

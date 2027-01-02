@@ -103,6 +103,8 @@ dit [ce qu'il sait](../apps/relay/README.md#ce-que-le-relais-sait) et
 | Ce que voit un appareil pas encore relié | `packages/interface/pairing.js` |
 | La recherche dans l'interface | `packages/interface/finder.js`, `packages/interface/seek.js` pour la boîte du PC |
 | Une action rapide sur une fiche | `packages/interface/quick-actions.js` |
+| Ce que les écrans partagent | `packages/interface/app-state.js`, `packages/interface/route.js`, `packages/interface/parts.js`, `packages/interface/status.js` |
+| La liste, la grille et leurs filtres | `packages/interface/library.js`, `packages/interface/filters.js` |
 | L'affichage d'une fiche | `packages/interface/card.js`, `packages/interface/profile.js` pour un profil, `packages/interface/notes.js` pour la note |
 | L'ajout d'un lien ou d'un fichier | `packages/interface/sends.js`, `packages/interface/adder.js`, et `packages/interface/share-sheet.js` après un partage |
 | Une page des Paramètres | `packages/interface/settings.js`, puis le module de la page |
